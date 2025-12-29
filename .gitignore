@@ -1,0 +1,36 @@
+# Environment files
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Rhasspy data
+mosquitto/data/*
+mosquitto/log/*
+rhasspy/profiles/*/intent_graph.pickle.gz
+rhasspy/profiles/*/g2p.fst
+llm_bridge*
