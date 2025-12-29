@@ -3,7 +3,7 @@ from openai import OpenAI
 
 client = OpenAI(
     base_url="https://router.huggingface.co/v1",
-    api_key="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",
+    api_key=os.getenv("HUGGINGFACE_API_KEY", "your-api-key-here"),
 )
 
 completion = client.chat.completions.create(

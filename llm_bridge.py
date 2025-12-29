@@ -11,7 +11,7 @@ sys.stderr = sys.stderr
 
 client = OpenAI(
     base_url="https://router.huggingface.co/v1",
-    api_key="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",
+    api_key=os.getenv("HUGGINGFACE_API_KEY", "your-api-key-here"),
 )
 
 app = Flask(__name__)
