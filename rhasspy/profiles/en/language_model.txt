@@ -1,0 +1,241 @@
+
+\data\
+ngram 1=56
+ngram 2=88
+ngram 3=84
+
+\1-grams:
+-99	<s>	-0.3436238
+-0.7052527	</s>
+-1.255187	what	-0.3728934
+-1.593204	tell	-0.4583834
+-1.637167	whats	-0.4302305
+-1.336137	time	-0.4302304
+-1.403394	me	-0.2367986
+-1.091078	is	-0.474848
+-0.9541568	the	-0.305335
+-1.938197	it	-0.266345
+-1.488011	how	-0.2032188
+-1.336137	weather	-0.3281027
+-1.938197	forecast	-0.266345
+-1.938197	like	-0.266345
+-2.155344	explain	-0.1799586
+-2.155344	who	-0.1799586
+-2.155344	when	-0.1799586
+-2.155344	where	-0.1799586
+-2.155344	why	-0.1799586
+-2.155344	can	-0.1799586
+-2.155344	write	-0.1799586
+-2.155344	quantum	-0.1799586
+-1.854314	does	-0.1799586
+-2.155344	invented	-0.1799586
+-2.155344	was	-0.1799586
+-2.155344	you	-0.1799586
+-2.155344	do	-0.1799586
+-2.155344	old	-0.1799586
+-2.155344	physics	-0.1799586
+-2.155344	rhasspy	-0.1799586
+-2.155344	about	-0.1799586
+-2.155344	artificial	-0.1799586
+-2.155344	help	-0.1799586
+-2.155344	this	-0.1799586
+-2.155344	i	-0.1799586
+-1.854314	a	-0.1799586
+-2.155344	work	-0.1799586
+-2.155344	python	-0.1799586
+-2.155344	intelligence	-0.1799586
+-2.155344	internet	-0.1799586
+-2.155344	first	-0.1799586
+-2.155344	eiffel	-0.1799586
+-2.155344	sky	-0.1799586
+-2.155344	mean	-0.1799586
+-2.155344	make	-0.1799586
+-2.155344	joke	-0.1799586
+-2.155344	poem	-0.1799586
+-2.155344	capital	-0.1799586
+-2.155344	computer	-0.1799586
+-2.155344	tower	-0.1799586
+-2.155344	blue	-0.1799586
+-2.155344	pizza	-0.1799586
+-2.155344	of	-0.1799586
+-2.155344	earth	-0.1799586
+-2.155344	made	-0.1799586
+-2.155344	france	-0.1799586
+
+\2-grams:
+-0.746432	<s> what	-0.3728933
+-1.084449	<s> tell	-0.4583834
+-1.128412	<s> whats	-0.4302304
+-0.9792559	<s> how	-0.2032188
+-1.276712	<s> weather	-0.266345
+-1.646589	<s> explain	-0.1799586
+-1.646589	<s> who	-0.1799586
+-1.646589	<s> when	-0.1799586
+-1.646589	<s> where	-0.1799586
+-1.646589	<s> why	-0.1799586
+-1.646589	<s> can	-0.1799586
+-1.646589	<s> write	-0.1799586
+-0.8566519	what time	-0.266345
+-0.3782768	what is	-0.3728935
+-1.105429	what does	-0.1799586
+-0.17671	tell me	-0.2107033
+-0.1739707	whats the	-0.266345
+-0.2638447	time </s>
+-0.7275222	time is	-0.266345
+-0.7242718	me </s>
+-0.7279276	me the	-0.266345
+-1.105349	me about	-0.1799586
+-0.8043194	me a	-0.1799587
+-0.2594296	is the	-0.2468724
+-1.006959	is it	-0.266345
+-1.224106	is artificial	-0.1799586
+-0.7447735	the time	-0.5489352
+-0.7447735	the weather	-0.3559728
+-1.453038	the internet	-0.1799586
+-1.453038	the first	-0.1799586
+-1.453038	the eiffel	-0.1799586
+-1.453038	the sky	-0.1799586
+-1.453038	the capital	-0.1799586
+-1.453038	the earth	-0.1799586
+-0.2478071	it </s>
+-0.7367931	how is	-0.266345
+-1.049892	how does	-0.1799586
+-1.07177	how do	-0.1799586
+-1.07177	how old	-0.1799586
+-0.4464621	weather </s>
+-0.8602137	weather forecast	-0.266345
+-0.8602137	weather like	-0.266345
+-0.2478071	forecast </s>
+-0.2478071	like </s>
+-0.463613	explain quantum	-0.1799586
+-0.463613	who invented	-0.1799586
+-0.463613	when was	-0.1799586
+-0.4058078	where is	-0.1799586
+-0.4058078	why is	-0.1799586
+-0.463613	can you	-0.1799586
+-0.437298	write me	-0.1799586
+-0.463613	quantum physics	-0.1799586
+-0.7588462	does rhasspy	-0.1799586
+-0.7588462	does this	-0.1799586
+-0.3843913	invented the	-0.1799586
+-0.3843913	was the	-0.1799586
+-0.463613	you help	-0.1799586
+-0.463613	do i	-0.1799586
+-0.4058078	old is	-0.1799586
+-0.3283673	physics </s>
+-0.463613	rhasspy work	-0.1799586
+-0.463613	about python	-0.1799586
+-0.463613	artificial intelligence	-0.1799586
+-0.437298	help me	-0.1799586
+-0.463613	this mean	-0.1799586
+-0.463613	i make	-0.1799586
+-0.7588462	a joke	-0.1799586
+-0.7588462	a poem	-0.1799586
+-0.3283673	work </s>
+-0.3283673	python </s>
+-0.3283673	intelligence </s>
+-0.3283673	internet </s>
+-0.463613	first computer	-0.1799586
+-0.463613	eiffel tower	-0.1799586
+-0.463613	sky blue	-0.1799586
+-0.3283673	mean </s>
+-0.463613	make pizza	-0.1799586
+-0.3283673	joke </s>
+-0.3283673	poem </s>
+-0.463613	capital of	-0.1799586
+-0.463613	computer made	-0.1799586
+-0.3283673	tower </s>
+-0.3283673	blue </s>
+-0.3283673	pizza </s>
+-0.463613	of france	-0.1799586
+-0.3283673	earth </s>
+-0.3283673	made </s>
+-0.3283673	france </s>
+
+\3-grams:
+-0.7483356	<s> what time
+-0.2506362	<s> what is
+-0.9756748	<s> what does
+-0.05371496	<s> tell me
+-0.05678636	<s> whats the
+-0.6066886	<s> how is
+-0.8657563	<s> how does
+-0.8745906	<s> how do
+-0.8745906	<s> how old
+-0.2731504	<s> weather forecast
+-0.2468353	<s> explain quantum
+-0.2468353	<s> who invented
+-0.2468353	<s> when was
+-0.2227174	<s> where is
+-0.2227174	<s> why is
+-0.2468353	<s> can you
+-0.2360878	<s> write me
+-0.251927	what time is
+-0.1545014	what is the
+-0.8726603	what is artificial
+-0.3425852	what does this
+-0.5392898	tell me the
+-0.8134597	tell me about
+-0.6947502	tell me a
+-0.485868	whats the time
+-0.485868	whats the weather
+-0.2909628	time is it
+-0.2550018	me the time
+-0.2468353	me about python
+-0.5455308	me a joke
+-0.5455308	me a poem
+-0.7402845	is the time
+-0.5820974	is the weather
+-1.164793	is the eiffel
+-1.164793	is the sky
+-1.164793	is the capital
+-1.164793	is the earth
+-0.1166119	is it </s>
+-0.2468353	is artificial intelligence
+-0.05980075	the time </s>
+-0.2752751	the weather </s>
+-0.6068463	the weather like
+-0.1874431	the internet </s>
+-0.2468353	the first computer
+-0.2468353	the eiffel tower
+-0.2468353	the sky blue
+-0.2468353	the capital of
+-0.1874431	the earth </s>
+-0.1212279	how is the
+-0.3425852	how does rhasspy
+-0.2468353	how do i
+-0.2227174	how old is
+-0.1166119	weather forecast </s>
+-0.1166119	weather like </s>
+-0.2468353	explain quantum physics
+-0.2133042	who invented the
+-0.2133042	when was the
+-0.1531475	where is the
+-0.1531475	why is the
+-0.2468353	can you help
+-0.3536648	write me a
+-0.1874431	quantum physics </s>
+-0.2468353	does rhasspy work
+-0.2468353	does this mean
+-0.4406624	invented the internet
+-0.4406624	was the first
+-0.2360878	you help me
+-0.2468353	do i make
+-0.1531475	old is the
+-0.1874431	rhasspy work </s>
+-0.1874431	about python </s>
+-0.1874431	artificial intelligence </s>
+-0.3335608	help me </s>
+-0.1874431	this mean </s>
+-0.2468353	i make pizza
+-0.1874431	a joke </s>
+-0.1874431	a poem </s>
+-0.2468353	first computer made
+-0.1874431	eiffel tower </s>
+-0.1874431	sky blue </s>
+-0.1874431	make pizza </s>
+-0.2468353	capital of france
+-0.1874431	computer made </s>
+-0.1874431	of france </s>
+
+\end\

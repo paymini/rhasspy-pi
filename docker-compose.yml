@@ -1,0 +1,53 @@
+services:
+  mosquitto:
+    image:  eclipse-mosquitto:latest
+    container_name: mosquitto
+    restart: unless-stopped
+    ports:
+      - "1883:1883"        # MQTT port
+      - "9001:9001"        # WebSocket port
+    volumes: 
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+    networks:
+      - app-network
+    
+  rhasspy:
+    image:  "rhasspy/rhasspy"
+    container_name: rhasspy
+    restart: unless-stopped
+    environment:
+      - TZ=Europe/Berlin
+      - RHASSPY_MQTT_HOST=mosquitto
+      - RHASSPY_MQTT_PORT=1883
+    volumes:
+      - ./rhasspy/profiles:/profiles
+      - /etc/localtime:/etc/localtime:ro
+    ports:
+      - "12101:12101"   # Rhasspy web interface
+    networks:
+      - app-network
+    # devices:
+    #   - "/dev/snd:/dev/snd"  # Not available on macOS
+    command: --user-profiles /profiles --profile en
+    depends_on: 
+      - mosquitto
+      - llm-bridge
+
+  llm-bridge:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: llm-bridge
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    networks:
+      - app-network
+    environment:
+      - FLASK_ENV=production
+
+networks:
+  app-network:
+    driver: bridge

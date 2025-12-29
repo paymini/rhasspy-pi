@@ -1,0 +1,37 @@
+{
+    "dialogue": {
+        "system": "rhasspy"
+    },
+    "handle": {
+        "remote": {
+            "handle_not_recognized": true,
+            "url": "http://llm-bridge:5000/rhasspy"
+        },
+        "system": "remote"
+    },
+    "intent": {
+        "fsticuffs": {
+            "intent_fst": "intent.fst"
+        },
+        "system": "fsticuffs"
+    },
+    "microphone": {
+        "system": "arecord"
+    },
+    "mqtt": {
+        "enabled": true,
+        "host": "mosquitto"
+    },
+    "sounds": {
+        "system": "aplay"
+    },
+    "speech_to_text": {
+        "system": "pocketsphinx"
+    },
+    "text_to_speech": {
+        "system": "espeak"
+    },
+    "wake": {
+        "system": "pocketsphinx"
+    }
+}
